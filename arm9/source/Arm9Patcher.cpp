@@ -509,8 +509,7 @@ Arm9Patcher::PatchResult Arm9Patcher::ApplyPatches(const LoaderPlatform* loaderP
     }
     if (sdkVersion != 0 && !sdkVersion.IsTwlSdk())
     {
-        installRetailWaitHooks(patchContext, romHeader, patchesInParent, arm9Size);
-        // Test133: successful launches proceed normally; allocation-failure diagnostics remain.
+            // installRetailWaitHooks(patchContext, romHeader, patchesInParent, arm9Size);
     }
     dc_flushAll();
     dc_drainWriteBuffer();
